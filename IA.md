@@ -25,6 +25,6 @@ Por ser uma biblioteca já muito bem implementada e com uma IA já treinada, sem
 
 Nesse contexto apenas usamos a função face_locations(imagem, number_of_times_to_upsample), em que abrimos uma imagem pela função load_image_file(filename) e retorna uma lista da posição, em pixel, do rosto encontrado em quatro pontos, que formam um quadrilátero. Porém o number_of_times_to_upsample é uma forma de estipular quanto a imagem irá sofrer um upsample(aumentar o tamanho da imagem) para encontrar rostos menores na imagem, porém quanto maior a imagem, mais o algoritmo terá de calcular para percorrer toda foto para encontrar um rosto.
 
-Depois de analisar, foi verificado que um valor muito alto não é benéfico, pois demora muito e não encontra tantos rostos a mais. Por isso, o recomendado é manter o valor à 0, caso a velocidade seja prioridade, ou um valor até 2.
+Depois de analisar, foi verificado que um valor muito alto não é benéfico, pois demora muito e não encontra tantos rostos a mais. Por isso, o recomendado é manter o valor à 0, caso a velocidade seja prioridade, ou um valor até 2, caso precisão seja prioridade.
 
 
