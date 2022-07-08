@@ -36,7 +36,7 @@ Isto dar√° uma nova cor para cada pixel da imagem, como se esta cor fosse uma m√
 
 ***
 
-### Fontes:
+### Fontes
 
 [Gaussian Blur Algorithm](https://www.pixelstech.net/article/1353768112-Gaussian-Blur-Algorithm)
 
